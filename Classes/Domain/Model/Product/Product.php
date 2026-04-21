@@ -505,7 +505,7 @@ class Product extends AbstractProduct
     public function getCalculatedBasePrice()
     {
         if ($this->getIsMeasureUnitCompatibility()) {
-            return $this->getMinPrice() * $this->getMeasureUnitFactor();
+            return $this->getBestSpecialPrice() * $this->getMeasureUnitFactor();
         }
 
         return false;
